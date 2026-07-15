@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pavitra Pandey | Full Stack Software Engineer Portfolio</title>
+    <meta name="description" content="Portfolio of Pavitra Pandey - Full-stack software engineer and final-year IT student. Specialized in MERN stack, Java, FastAPI, and spatial databases. Check out SIH 2025 DWLR Ground Monitor, Algo-Vault, and more.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress" class="scroll-progress-line"></div>
+
+    <!-- Sleek Page Loader -->
+    <div id="loader" class="loader-wrapper">
+        <div class="loader-content">
+            <div class="loader-logo">PP</div>
+            <div class="loader-bar-bg">
+                <div class="loader-bar"></div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Animated Background Blobs -->
+    <div class="bg-glow-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header id="header">
+        <div class="nav-container">
+            <a href="#landing" class="logo">
+                <span class="logo-box">PP</span>
+            </a>
+            
+            <button class="mobile-toggle" aria-label="Toggle navigation menu" id="mobile-toggle">
+                <span class="hamburger"></span>
+            </button>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#landing" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- PAGE 1: LANDING -->
+        <section id="landing" class="hero-section section-padding">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-greeting font-mono">Hi, I am</span>
+                    <h1 class="hero-title text-shimmer">Pavitra Pandey</h1>
+                    <h2 class="hero-subtitle font-mono">Software Engineer | Full Stack (MERN) | DSA & Algorithms | AI/ML Integration | Java</h2>
+                    
+                    <p class="hero-desc reveal-fade-up">
+                        Full-stack software engineer and IT student specializing in building high-performance systems. 
+                        From designing a real-time groundwater monitoring engine for SIH 2025 to optimizing local development workflows, 
+                        I create clean solutions to hard problems. Ranked #1 on Codolio, E-Cell Technical Co-Head, and ready to ship code that holds up under real use.
+                    </p>
+
+                    <div class="hero-ctas">
+                        <a href="#about" class="btn btn-primary shimmer-hover-btn">
+                            Learn More About Me
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><polyline points="19 12 12 19 5 12"></polyline></svg>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            Get In Touch
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        </a>
+                    </div>
+
+                    <div class="hero-socials">
+                        <a href="https://github.com/2005pavitra" target="_blank" rel="noopener" aria-label="GitHub" class="social-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/pavitra-pandey/" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        </a>
+                        <a href="mailto:pavitrapandeysagar@gmail.com" aria-label="Email" class="social-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 3D Laptop Animation -->
+                <div class="laptop-scene" id="laptop-scene">
+                    <div class="laptop">
+                        <!-- Laptop Lid / Screen -->
+                        <div class="laptop-lid" id="laptop-lid">
+                            <div class="laptop-screen">
+                                <div class="screen-content" id="screen-content">
+                                    <!-- Top bar mimicking a code editor -->
+                                    <div class="screen-topbar">
+                                        <div class="topbar-dots">
+                                            <span class="dot dot-red"></span>
+                                            <span class="dot dot-yellow"></span>
+                                            <span class="dot dot-green"></span>
+                                        </div>
+                                        <span class="topbar-title font-mono">terminal — pavitra</span>
+                                    </div>
+                                    <!-- Screen body content -->
+                                    <div class="screen-body">
+                                        <img src="assets/profile.png" alt="Pavitra Pandey" class="screen-avatar" id="screen-avatar">
+                                        <div class="screen-text-block">
+                                            <div class="typewriter-line font-mono" id="typewriter-line-1"></div>
+                                            <div class="typewriter-line font-mono text-amber" id="typewriter-line-2"></div>
+                                            <div class="typewriter-line font-mono text-secondary" id="typewriter-line-3"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Screen glow reflection -->
+                                <div class="screen-glow"></div>
+                            </div>
+                        </div>
+                        <!-- Laptop Base / Keyboard -->
+                        <div class="laptop-base">
+                            <div class="keyboard-surface">
+                                <div class="keyboard-keys">
+                                    <div class="key-row"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+                                    <div class="key-row"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+                                    <div class="key-row"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+                                    <div class="key-row spacebar-row"><span class="spacebar"></span></div>
+                                </div>
+                                <div class="trackpad"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 2: ABOUT ME -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle font-mono">01. Identity</span>
+                    <h2 class="section-title">About Me</h2>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-photo-wrapper reveal-slide-left">
+                        <div class="about-photo-frame">
+                            <img src="assets/profile.png" alt="Pavitra Pandey Profile Photo" class="about-photo">
+                        </div>
+                    </div>
+
+                    <div class="about-content">
+                        <p class="about-text">
+                            I'm a third-year Information Technology student at UIT, RGPV Bhopal, and a full-stack
+                            engineer who works comfortably across React, React Native, Node.js/Express, and
+                            FastAPI. My strongest work sits at the intersection of solid backend engineering and
+                            applied AI — the DWLR Groundwater Monitor project paired a FastAPI/PostgreSQL/PostGIS
+                            backend with Prophet and ARIMA forecasting models to help policymakers read water data
+                            that used to sit unused. I care about developer ergonomics as much as end-user
+                            experience, which is why side projects like Algo-Vault exist — tools I built because I
+                            needed them myself. Outside of shipped projects, I've solved 400+ DSA problems across
+                            LeetCode, CodeChef, and Codeforces, and I mentor junior students as Technical Co-Head
+                            at E-Cell. I'm most interested in roles where I can keep building real systems, not
+                            just prototypes.
+                        </p>
+
+                        <div class="about-cards">
+                            <!-- Flip Card 1: Mission -->
+                            <div class="flip-card reveal-flip">
+                                <div class="flip-card-inner">
+                                    <div class="flip-card-front card-dark-bg">
+                                        <div class="flip-icon">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C9932E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-compass"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg>
+                                        </div>
+                                        <h3 class="flip-title">My Mission</h3>
+                                        <p class="flip-hint font-mono">Hover to view</p>
+                                    </div>
+                                    <div class="flip-card-back accent-amber-bg">
+                                        <p class="flip-back-text">
+                                            "Build software that makes hard, unglamorous problems — like groundwater data no one reads — into something people actually use."
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Flip Card 2: Vision -->
+                            <div class="flip-card reveal-flip" style="transition-delay: 0.15s;">
+                                <div class="flip-card-inner">
+                                    <div class="flip-card-front card-dark-bg">
+                                        <div class="flip-icon">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4FD1C5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-eye"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                                        </div>
+                                        <h3 class="flip-title">My Vision</h3>
+                                        <p class="flip-hint font-mono">Hover to view</p>
+                                    </div>
+                                    <div class="flip-card-back accent-teal-bg">
+                                        <p class="flip-back-text">
+                                            "Grow into an engineer who can take a system from a hackathon prototype to production, and mentor others doing the same."
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="about-ctas">
+                            <span class="font-mono label-view">View My Work:</span>
+                            <div class="about-links-grid font-mono">
+                                <a href="#experience" class="about-link-btn">Experience</a>
+                                <a href="#education" class="about-link-btn">Education</a>
+                                <a href="#projects" class="about-link-btn">Projects</a>
+                                <a href="#skills" class="about-link-btn">Skills</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 3: EXPERIENCE / LEADERSHIP -->
+        <section id="experience" class="experience-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle font-mono">02. Leadership</span>
+                    <h2 class="section-title">Experience & Leadership</h2>
+                </div>
+
+                <div class="experience-timeline">
+                    <!-- Experience Card -->
+                    <div class="experience-card card-dark-bg reveal-curtain">
+                        <div class="exp-header-panel">
+                            <div class="exp-title-block">
+                                <h3 class="exp-role">Technical Co-Head</h3>
+                                <h4 class="exp-org font-mono text-teal">E-Cell, UIT-RGPV</h4>
+                            </div>
+                            <span class="exp-date font-mono">2023 – Present</span>
+                        </div>
+                        
+                        <div class="exp-body">
+                            <div class="exp-subheading font-mono">Responsibilities:</div>
+                            <ul class="exp-bullets">
+                                <li class="stagger-bullet">Mentored junior students during technical onboarding — dev environment setup and core web fundamentals.</li>
+                                <li class="stagger-bullet">Co-organized tech events and inter-college coordination activities.</li>
+                                <li class="stagger-bullet">Led digital initiatives within the entrepreneurship cell.</li>
+                            </ul>
+                            
+                            <div class="exp-subheading font-mono">Key Accomplishments:</div>
+                            <ul class="exp-bullets">
+                                <li class="stagger-bullet">Built internal tools and technical workflows used by 50+ members.</li>
+                                <li class="stagger-bullet">Applied engineering judgment to streamline E-Cell's technical operations.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 4: EDUCATION -->
+        <section id="education" class="education-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle font-mono">03. Background</span>
+                    <h2 class="section-title">Education</h2>
+                </div>
+
+                <div class="education-grid">
+                    <!-- Education Card -->
+                    <div class="education-card card-dark-bg reveal-drop-rotate">
+                        <div class="edu-header">
+                            <div class="edu-degree-line">
+                                <h3 class="edu-degree">B.Tech in Information Technology</h3>
+                                <span class="edu-score font-mono">CGPA: 7.11</span>
+                            </div>
+                            <h4 class="edu-school text-amber">University Institute of Technology, RGPV, Bhopal</h4>
+                            <div class="edu-timeline font-mono text-secondary">Nov 2023 – Present | 3rd Year, Full-time</div>
+                        </div>
+                        <div class="edu-body">
+                            <div class="edu-highlights-title font-mono">Key Highlights:</div>
+                            <ul class="edu-highlights">
+                                <li>Core coursework in Object Oriented Programming (OOP), Database Management Systems (DBMS), Data Structures & Algorithms (DSA), Analysis of Algorithms, and Time/Space Complexity.</li>
+                                <li>Strong foundation in RESTful API development and microservices architecture.</li>
+                                <li>Applying computer science fundamentals directly to production-style projects (SIH 2025, MERN stack web applications).</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 5: PROJECTS -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle font-mono">04. Works</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card card-dark-bg reveal-blur-sharp">
+                        <div class="project-main-info">
+                            <div class="project-header">
+                                <div class="project-meta-top font-mono text-amber">Smart India Hackathon 2025 (Ministry of Jal Shakti - CGWB)</div>
+                                <h3 class="project-title">DWLR Groundwater Monitor</h3>
+                            </div>
+                            <p class="project-desc">
+                                Full-stack real-time groundwater monitoring system integrating DWLR sensor data with a FastAPI + PostgreSQL/PostGIS backend and a cross-platform React Native app, built for CGWB under national hackathon constraints.
+                            </p>
+                            <div class="project-outcomes">
+                                <h4 class="outcome-title font-mono">Key Deliverables:</h4>
+                                <ul class="outcome-list">
+                                    <li>AI/ML forecasting engine (Prophet + ARIMA) predicting water availability and flagging anomalies.</li>
+                                    <li>GIS heatmap visualization of recharge/depletion zones via PostGIS spatial queries.</li>
+                                    <li>Role-based dashboards for researchers, policymakers, and citizens.</li>
+                                    <li>Containerized with Docker Compose; REST API documented with Swagger.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="project-footer">
+                            <div class="project-tech-tags font-mono">
+                                <span class="tech-pill">React Native</span>
+                                <span class="tech-pill">Expo</span>
+                                <span class="tech-pill">FastAPI</span>
+                                <span class="tech-pill">Python</span>
+                                <span class="tech-pill">PostgreSQL</span>
+                                <span class="tech-pill">PostGIS</span>
+                                <span class="tech-pill">Prophet</span>
+                                <span class="tech-pill">Pandas</span>
+                                <span class="tech-pill">Docker</span>
+                            </div>
+                            <div class="project-links font-mono">
+                                <span class="project-status-live">Live</span>
+                                <a href="https://github.com/2005pavitra" target="_blank" rel="noopener" class="project-link">
+                                    GitHub
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-external-link"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card card-dark-bg reveal-blur-sharp" style="transition-delay: 0.1s;">
+                        <div class="project-main-info">
+                            <div class="project-header">
+                                <div class="project-meta-top font-mono text-teal">Habit & Revision Assistant</div>
+                                <h3 class="project-title">Algo-Vault</h3>
+                            </div>
+                            <p class="project-desc">
+                                Full-stack MERN app + Chrome Extension (Manifest V3) that auto-captures LeetCode/CodeChef submissions and schedules spaced-repetition revisions to fight the Forgetting Curve.
+                            </p>
+                            <div class="project-outcomes">
+                                <h4 class="outcome-title font-mono">Key Deliverables:</h4>
+                                <ul class="outcome-list">
+                                    <li>Chrome Extension hooks into submission events, piping code & metadata to MongoDB Atlas.</li>
+                                    <li>Spaced repetition algorithm (Again/Hard/Good/Easy rating) dynamically adjusts review intervals.</li>
+                                    <li>Consistency tracking heatmap and full syntax-highlighted code editor for review.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="project-footer">
+                            <div class="project-tech-tags font-mono">
+                                <span class="tech-pill">React</span>
+                                <span class="tech-pill">Vite</span>
+                                <span class="tech-pill">Node.js</span>
+                                <span class="tech-pill">Express</span>
+                                <span class="tech-pill">MongoDB</span>
+                                <span class="tech-pill">Mongoose</span>
+                                <span class="tech-pill">Tailwind CSS</span>
+                                <span class="tech-pill">Chrome API</span>
+                            </div>
+                            <div class="project-links font-mono">
+                                <span class="project-status-live">Live</span>
+                                <a href="https://github.com/2005pavitra/Algo-Vault" target="_blank" rel="noopener" class="project-link">
+                                    GitHub
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-external-link"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card card-dark-bg reveal-blur-sharp" style="transition-delay: 0.2s;">
+                        <div class="project-main-info">
+                            <div class="project-header">
+                                <div class="project-meta-top font-mono text-secondary">Google OAuth 2.0 Integration</div>
+                                <h3 class="project-title">Email Blaster</h3>
+                            </div>
+                            <p class="project-desc">
+                                Secure web application for students to send formal academic emails to HODs and faculty via Google OAuth 2.0, storing zero sensitive passwords server-side.
+                            </p>
+                            <div class="project-outcomes">
+                                <h4 class="outcome-title font-mono">Key Deliverables:</h4>
+                                <ul class="outcome-list">
+                                    <li>Auto-generation of unique verification Reference IDs per email for anti-spam tracking.</li>
+                                    <li>Password-protected Admin Dashboard featuring live transmission logs, dispatch success rates, and delivery stats.</li>
+                                    <li>Monorepo deployment: React frontend on Vercel, Node/Express API server on Render.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="project-footer">
+                            <div class="project-tech-tags font-mono">
+                                <span class="tech-pill">React</span>
+                                <span class="tech-pill">Vite</span>
+                                <span class="tech-pill">Node.js</span>
+                                <span class="tech-pill">Express</span>
+                                <span class="tech-pill">MongoDB Atlas</span>
+                                <span class="tech-pill">Gmail API</span>
+                                <span class="tech-pill">Google OAuth</span>
+                            </div>
+                            <div class="project-links font-mono">
+                                <a href="https://github.com/2005pavitra" target="_blank" rel="noopener" class="project-link">
+                                    GitHub
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-external-link"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 6: SKILLS -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle font-mono">05. Capabilities</span>
+                    <h2 class="section-title">Technical Expertise</h2>
+                </div>
+
+                <div class="skills-grid reveal-grid-wave">
+                    <!-- Languages -->
+                    <div class="skills-card card-dark-bg">
+                        <h3 class="skills-cat-title font-mono text-amber">Languages</h3>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <div class="skill-info font-mono">
+                                    <span>Java</span>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar text-amber-bg" data-width="90"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info font-mono">
+                                    <span>JavaScript</span>
+                                    <span class="skill-percent">88%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar text-amber-bg" data-width="88"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info font-mono">
+                                    <span>Python</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar text-amber-bg" data-width="85"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info font-mono">
+                                    <span>HTML</span>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar text-amber-bg" data-width="90"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info font-mono">
+                                    <span>CSS</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar text-amber-bg" data-width="85"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Frontend -->
+                    <div class="skills-card card-dark-bg">
+                        <h3 class="skills-cat-title font-mono text-teal">Frontend</h3>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <div class="skill-info font-mono">
+                                    <span>React.js</span>
+                                    <span class="skill-percent">88%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar text-teal-bg" data-width="88"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info font-mono">
+                                    <span>React Native / Expo</span>
+                                    <span class="skill-percent">82%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar text-teal-bg" data-width="82"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info font-mono">
+                                    <span>Tailwind CSS</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar text-teal-bg" data-width="85"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info font-mono">
+                                    <span>Bootstrap</span>
+                                    <span class="skill-percent">78%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar text-teal-bg" data-width="78"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Backend -->
+                    <div class="skills-card card-dark-bg">
+                        <h3 class="skills-cat-title font-mono text-secondary">Backend</h3>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <div class="skill-info font-mono">
+                                    <span>Node.js</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar text-secondary-bg" data-width="85"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info font-mono">
+                                    <span>Express.js</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar text-secondary-bg" data-width="85"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info font-mono">
+                                    <span>FastAPI</span>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar text-secondary-bg" data-width="80"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Databases -->
+                    <div class="skills-card card-dark-bg">
+                        <h3 class="skills-cat-title font-mono text-amber">Databases</h3>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <div class="skill-info font-mono">
+                                    <span>MongoDB</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar text-amber-bg" data-width="85"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info font-mono">
+                                    <span>PostgreSQL + PostGIS</span>
+                                    <span class="skill-percent">78%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar text-amber-bg" data-width="78"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info font-mono">
+                                    <span>SQL</span>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar text-amber-bg" data-width="80"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- AI/ML -->
+                    <div class="skills-card card-dark-bg">
+                        <h3 class="skills-cat-title font-mono text-teal">AI/ML Models</h3>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <div class="skill-info font-mono">
+                                    <span>Facebook Prophet</span>
+                                    <span class="skill-percent">75%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar text-teal-bg" data-width="75"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info font-mono">
+                                    <span>ARIMA Modeling</span>
+                                    <span class="skill-percent">75%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar text-teal-bg" data-width="75"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info font-mono">
+                                    <span>Pandas (Data Science)</span>
+                                    <span class="skill-percent">78%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar text-teal-bg" data-width="78"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DevOps & Core CS -->
+                    <div class="skills-card card-dark-bg">
+                        <h3 class="skills-cat-title font-mono text-secondary">DevOps & Core CS</h3>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <div class="skill-info font-mono">
+                                    <span>Docker & Compose</span>
+                                    <span class="skill-percent">78%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar text-secondary-bg" data-width="78"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info font-mono">
+                                    <span>Git / GitHub</span>
+                                    <span class="skill-percent">88%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar text-secondary-bg" data-width="88"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info font-mono">
+                                    <span>Core Computer Science</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar text-secondary-bg" data-width="85"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 7: ACHIEVEMENTS -->
+        <section id="achievements" class="achievements-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle font-mono">06. Milestones</span>
+                    <h2 class="section-title">Achievements</h2>
+                    <p class="section-desc-light">"Built under real constraints, measured by real results."</p>
+                </div>
+
+                <!-- Achievements Counters -->
+                <div class="counters-grid">
+                    <div class="counter-card card-dark-bg">
+                        <div class="counter-val font-mono" data-target="2">0</div>
+                        <div class="counter-label font-mono">Years Experience</div>
+                    </div>
+                    <div class="counter-card card-dark-bg">
+                        <div class="counter-val font-mono" data-target="3">0</div>
+                        <div class="counter-label font-mono">Projects Shipped</div>
+                    </div>
+                    <div class="counter-card card-dark-bg">
+                        <div class="counter-val font-mono" data-target="400">0</div>
+                        <div class="counter-label font-mono">DSA Problems Solved</div>
+                    </div>
+                    <div class="counter-card card-dark-bg">
+                        <div class="counter-val font-mono" data-target="2">0</div>
+                        <div class="counter-label font-mono">Hackathon Awards</div>
+                    </div>
+                </div>
+
+                <!-- Achievements Grid Cards -->
+                <div class="achieve-cards-grid reveal-zoom-spring">
+                    <!-- Achievement 1 -->
+                    <div class="achieve-card card-dark-bg">
+                        <div class="achieve-meta font-mono">
+                            <span class="achieve-tag text-amber">Professional</span>
+                            <span class="achieve-year">2025</span>
+                        </div>
+                        <h3 class="achieve-title">Smart India Hackathon 2025 Finalist</h3>
+                        <h4 class="achieve-inst font-mono">Ministry of Jal Shakti (CGWB)</h4>
+                        <p class="achieve-desc">
+                            Selected team for a government-sponsored national hackathon; built and deployed a production-level groundwater monitoring system under competition constraints.
+                        </p>
+                    </div>
+
+                    <!-- Achievement 2 -->
+                    <div class="achieve-card card-dark-bg">
+                        <div class="achieve-meta font-mono">
+                            <span class="achieve-tag text-teal">Professional</span>
+                            <span class="achieve-year">2024</span>
+                        </div>
+                        <h3 class="achieve-title">Runner-Up — MLSA DevSprint Hackathon 1.0</h3>
+                        <h4 class="achieve-inst font-mono">Microsoft Learn Student Ambassadors</h4>
+                        <p class="achieve-desc">
+                            Competed against cross-regional teams building full-stack solutions under time constraints.
+                        </p>
+                    </div>
+
+                    <!-- Achievement 3 -->
+                    <div class="achieve-card card-dark-bg">
+                        <div class="achieve-meta font-mono">
+                            <span class="achieve-tag text-secondary">Academic</span>
+                            <span class="achieve-link-wrapper"><a href="https://codolio.com/profile/pavitra" target="_blank" rel="noopener" class="achieve-link font-mono">Codolio Profile &rarr;</a></span>
+                        </div>
+                        <h3 class="achieve-title">College Rank #1 on Codolio</h3>
+                        <h4 class="achieve-inst font-mono">UIT-RGPV Competitive Programming</h4>
+                        <p class="achieve-desc">
+                            C Score of 757.58 across all competitive programming metrics; 423+ DSA problems solved across LeetCode, CodeChef, and Codeforces (LeetCode Rating: 1515).
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 8: CONTACT -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle font-mono">07. Connect</span>
+                    <h2 class="section-title">Let's Build Something</h2>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Left: Form Panel -->
+                    <div class="contact-form-panel card-dark-bg reveal-slide-bottom-left" id="contact-form-container">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <input type="text" id="form-name" required placeholder=" " class="form-input">
+                                <label for="form-name" class="form-label">Full Name</label>
+                                <span class="input-line"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="email" id="form-email" required placeholder=" " class="form-input">
+                                <label for="form-email" class="form-label">Email Address</label>
+                                <span class="input-line"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="text" id="form-subject" required placeholder=" " class="form-input">
+                                <label for="form-subject" class="form-label">Subject</label>
+                                <span class="input-line"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <textarea id="form-message" required placeholder=" " rows="5" class="form-input textarea-input"></textarea>
+                                <label for="form-message" class="form-label">Message</label>
+                                <span class="input-line"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary shimmer-hover-btn send-btn" id="send-button">
+                                Send Message
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-send"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Right: Info Panel -->
+                    <div class="contact-info-panel card-dark-bg reveal-slide-bottom-right">
+                        <h3 class="info-title">Contact Information</h3>
+                        <p class="info-intro">Feel free to reach out to discuss job opportunities, project collaborations, or just to say hello.</p>
+                        
+                        <div class="info-items">
+                            <!-- Email -->
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C9932E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-mail"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                </div>
+                                <div class="info-text font-mono">
+                                    <span class="info-label">Email</span>
+                                    <a href="mailto:pavitrapandeysagar@gmail.com" class="info-value">pavitrapandeysagar@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <!-- Phone -->
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4FD1C5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-phone"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                </div>
+                                <div class="info-text font-mono">
+                                    <span class="info-label">Phone</span>
+                                    <a href="tel:+916261448184" class="info-value">+91-6261448184</a>
+                                </div>
+                            </div>
+
+                            <!-- Location -->
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E2E8F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-map-pin"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <div class="info-text font-mono">
+                                    <span class="info-label">Location</span>
+                                    <span class="info-value">Bhopal, India</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="info-social-block">
+                            <span class="social-label font-mono">Digital Footprint</span>
+                            <div class="info-socials">
+                                <a href="https://github.com/2005pavitra" target="_blank" rel="noopener" class="info-social-icon" aria-label="GitHub">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-github"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                </a>
+                                <a href="https://www.linkedin.com/in/pavitra-pandey/" target="_blank" rel="noopener" class="info-social-icon" aria-label="LinkedIn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-logo">PP</div>
+            <div class="footer-details">
+                <h3 class="footer-name">Pavitra Pandey</h3>
+                <p class="footer-tagline">Full-stack engineer, building things that hold up under real use.</p>
+            </div>
+            <div class="footer-links">
+                <a href="https://github.com/2005pavitra" target="_blank" rel="noopener" aria-label="GitHub">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-github"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/pavitra-pandey/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </a>
+                <a href="mailto:pavitrapandeysagar@gmail.com" aria-label="Email">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-mail"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </a>
+            </div>
+            <div class="footer-copyright font-mono">
+                &copy; 2026 Pavitra Pandey. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
