@@ -3,7 +3,7 @@ services:
     name: pavitra-portfolio
     env: static
     buildCommand: ""
-    staticPublishPath: .
+    staticPublishPath: ./
     routes:
       - type: rewrite
         source: /*
